@@ -228,6 +228,21 @@ footer .legal{margin-top:36px;padding-top:18px;border-top:1px solid rgba(243,238
 }
 @media (max-width:520px){.pc .row{flex-direction:column;align-items:stretch}.pc .add,.pc .stp{justify-content:space-between}.pc .bd{padding:12px}.pc h3{font-size:16px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.lhead h2{font-size:clamp(34px,4.4vw,64px);min-height:2.1em;max-width:16ch}
+#lh{will-change:transform,opacity}
+#partners{background:var(--dark2);color:var(--cream);padding:clamp(70px,11vh,110px) 0 clamp(50px,8vh,80px);border-top:1px solid rgba(243,238,228,.1);overflow:hidden}
+.ptop2{padding:0 clamp(20px,5vw,72px);margin-bottom:44px}.ptop2 .eb{color:var(--sand)}
+.ptop2 h2{font-size:clamp(34px,4vw,58px);margin-top:14px;max-width:16ch}
+.marq{position:relative;-webkit-mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.mtrack{display:flex;width:max-content;animation:marq 38s linear infinite}
+.marq:hover .mtrack{animation-play-state:paused}
+@keyframes marq{to{transform:translateX(-50%)}}
+.lg{flex:0 0 auto;width:clamp(170px,18vw,240px);height:110px;margin-right:14px;border:1px solid rgba(243,238,228,.12);border-radius:12px;display:grid;place-items:center;padding:22px}
+.lg img{max-width:100%;max-height:52px;object-fit:contain;filter:brightness(0) invert(.93) sepia(.18);opacity:.88;transition:opacity .3s}
+.lg:hover img{opacity:1}
+.lg span{font-family:var(--fh);font-size:24px;font-weight:500;letter-spacing:-.01em;color:#e9dfcd;opacity:.9}
+@media (max-width:900px){.lg{width:160px;height:88px}.lg span{font-size:20px}}
 </style>
 </head>
 <body class="lock">
@@ -309,9 +324,14 @@ footer .legal{margin-top:36px;padding-top:18px;border-top:1px solid rgba(243,238
 
 <!-- 7 legacy -->
 <section id="legacy" class="pin">
-  <div class="lhead"><div><span class="eb">Built on legacy, driven by vision</span><h2>From a copra mill to a coconut world.</h2></div></div>
+  <div class="lhead"><div><span class="eb">Built on legacy, driven by vision</span><h2 id="lh">From a copra mill to a coconut world.</h2></div></div>
   <div class="bigyr" id="bigyr">1976</div>
   <div class="ltrack" id="ltrack"></div>
+</section>
+
+<section id="partners">
+  <div class="ptop2"><span class="eb">The mill behind the brands</span><h2>Brands that trust our coconut.</h2></div>
+  <div class="marq"><div class="mtrack" id="mtrack"></div></div>
 </section>
 
 <section id="certs">
