@@ -231,18 +231,20 @@ footer .legal{margin-top:36px;padding-top:18px;border-top:1px solid rgba(243,238
 
 .lhead h2{font-size:clamp(34px,4.4vw,64px);min-height:2.1em;max-width:16ch}
 #lh{will-change:transform,opacity}
-#partners{background:var(--dark2);color:var(--cream);padding:clamp(70px,11vh,110px) 0 clamp(50px,8vh,80px);border-top:1px solid rgba(243,238,228,.1);overflow:hidden}
+#partners{position:relative;z-index:2;background:var(--dark);color:var(--cream);padding:30px 0 34px;border-top:1px solid rgba(243,238,228,.08);border-bottom:1px solid rgba(243,238,228,.08);display:flex;align-items:center;gap:30px;overflow:hidden}
+#partners>.eb{flex:none;color:var(--sand);padding-left:clamp(20px,5vw,72px);white-space:nowrap}
+#partners .marq{flex:1}
 .ptop2{padding:0 clamp(20px,5vw,72px);margin-bottom:44px}.ptop2 .eb{color:var(--sand)}
 .ptop2 h2{font-size:clamp(34px,4vw,58px);margin-top:14px;max-width:16ch}
 .marq{position:relative;-webkit-mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
-.mtrack{display:flex;width:max-content;animation:marq 38s linear infinite}
+.mtrack{display:flex;width:max-content;animation:marq 28s linear infinite}
 .marq:hover .mtrack{animation-play-state:paused}
 @keyframes marq{to{transform:translateX(-50%)}}
-.lg{flex:0 0 auto;width:clamp(170px,18vw,240px);height:110px;margin-right:14px;border:1px solid rgba(243,238,228,.12);border-radius:12px;display:grid;place-items:center;padding:22px}
-.lg img{max-width:100%;max-height:62px;object-fit:contain;opacity:.9;transition:opacity .3s}
+.lg{flex:0 0 auto;height:64px;padding:0 clamp(30px,4vw,56px);display:grid;place-items:center}
+.lg img{max-width:150px;max-height:48px;object-fit:contain;opacity:.9;transition:opacity .3s}
 .lg:hover img{opacity:1}
 .lg span{font-family:var(--fh);font-size:24px;font-weight:500;letter-spacing:-.01em;color:#e9dfcd;opacity:.9}
-@media (max-width:900px){.lg{width:160px;height:88px}.lg span{font-size:20px}}
+@media (max-width:900px){#partners{flex-direction:column;align-items:stretch;gap:16px;padding:24px 0}#partners>.eb{padding-left:20px}.lg{height:52px;padding:0 26px}.lg img{max-width:110px;max-height:38px}.lg span{font-size:19px}}
 </style>
 </head>
 <body class="lock">
@@ -271,6 +273,8 @@ footer .legal{margin-top:36px;padding-top:18px;border-top:1px solid rgba(243,238
   <div class="cap c" id="c3" style="opacity:0"><span class="eb">Welcome to</span><h2>mmore than a nut</h2><p>Oils and foods, shell craft, coir, coconut wood and tiles. All from one tree.</p><div class="ctas"><a class="btn lt" href="#aisle">Walk the aisles</a><a class="btn ol" href="#pantry">Shop the pantry</a></div></div>
   <div class="hint" id="hint">Scroll to walk in<i></i></div>
 </section>
+
+<section id="partners"><span class="eb">Trusted by</span><div class="marq"><div class="mtrack" id="mtrack"></div></div></section>
 
 <!-- 2 the tree -->
 <section id="tree" class="pin">
@@ -327,11 +331,6 @@ footer .legal{margin-top:36px;padding-top:18px;border-top:1px solid rgba(243,238
   <div class="lhead"><div><span class="eb">Built on legacy, driven by vision</span><h2 id="lh">From a copra mill to a coconut world.</h2></div></div>
   <div class="bigyr" id="bigyr">1976</div>
   <div class="ltrack" id="ltrack"></div>
-</section>
-
-<section id="partners">
-  <div class="ptop2"><span class="eb">The mill behind the brands</span><h2>Brands that trust our coconut.</h2></div>
-  <div class="marq"><div class="mtrack" id="mtrack"></div></div>
 </section>
 
 <section id="certs">
