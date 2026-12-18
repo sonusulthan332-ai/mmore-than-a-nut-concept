@@ -76,10 +76,10 @@ nav a:hover{color:var(--ink)}
 
 .story{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,80px);align-items:center}
 .story .ph{aspect-ratio:4/5}
-.story p{color:var(--ink2)}
-.story p+p{margin-top:1em}
-.story h2{margin-bottom:20px}
-.story .quote{font-family:var(--fh);font-weight:300;font-size:clamp(22px,2.4vw,30px);line-height:1.3;color:var(--ink);border-left:2px solid var(--coir);padding-left:20px;margin-top:26px}
+#story p{color:var(--ink2)}
+#story p+p{margin-top:1em}
+#story h2{margin-bottom:20px}
+#story .quote{font-family:var(--fh);font-weight:300;font-size:clamp(22px,2.4vw,30px);line-height:1.3;color:var(--ink);border-left:2px solid var(--coir);padding-left:20px;margin-top:26px}
 
 .tree{background:var(--cream)}
 .parts{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,24px)}
@@ -140,7 +140,12 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   .facts div{padding:20px var(--pad);border-right:0}
   .facts div:nth-child(odd){border-right:1px solid var(--line)}
   .facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}
-  .stop{height:auto;aspect-ratio:4/5}
+  .stop{height:auto;aspect-ratio:auto;background:none}
+  .stop img{position:relative;aspect-ratio:4/3;border-radius:8px}
+  .stop::after{display:none}
+  .stop .cap{position:static;padding:16px 2px 4px}
+  .stop .cap small{font-size:11px;letter-spacing:.14em}
+  .track{border-radius:0}
   .story,.visit .w{grid-template-columns:1fr}
   .story .ph{aspect-ratio:4/3}
   .parts{grid-template-columns:1fr 1fr;gap:16px 12px}
@@ -197,7 +202,6 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;gap:8px;background:rgba(31,22,14,.94);border-radius:999px;padding:6px}
   .mbar a{flex:1;text-align:center;font-family:var(--fh);font-size:15px;padding:11px 0;border-radius:999px;color:var(--cream)}
   .mbar a:first-child{background:var(--cream);color:var(--dark)}
-  footer{padding-bottom:90px}
 }
 </style>
 </head>
@@ -249,7 +253,7 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 </div></section>
 
 <section id="process"><div class="w">
-  <div class="head"><div><span class="eb">Palm to pouch</span><h2>How our coconut is handled.</h2></div><p class="lead">The same steps Kerala has followed for generations, with the testing and standards of a modern mill.</p></div>
+  <div class="head"><div><span class="eb">Palm to pouch</span><h2>Made by skilled hands.</h2></div><p class="lead">Climbers, dehuskers and coir spinners still work the way Kerala has for generations. Our mill adds the testing and standards of today.</p></div>
   <div class="steps">
     <div class="step"><div class="ph"><img src="../assets/climb.jpg" alt="A climber on a coconut palm"></div><span class="num">01</span><h3>Harvested by hand</h3><p>Climbers pick mature coconuts from Kerala's palms.</p></div>
     <div class="step"><div class="ph"><img src="../assets/husk.jpg" alt="Husking a coconut"></div><span class="num">02</span><h3>Husked</h3><p>The fibre is pulled away and sent on for coir.</p></div>
@@ -259,9 +263,7 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   </div>
 </div></section>
 
-<section id="story"><div class="w story">
-  <div class="ph"><img src="../assets/kernel.jpg" alt="A fresh coconut split open"></div>
-  <div>
+<section id="story"><div class="w"><div style="max-width:760px">
     <span class="eb">Our story</span>
     <h2>A mill that grew with Kerala's coconut.</h2>
     <p>Mezhukkattil Mills started in 1976, pressing coconut oil and trading copra for other businesses. In 2011 we began making private-label oil for multinational companies and export markets.</p>
@@ -286,15 +288,6 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     <div class="part"><div class="ph"><img src="../assets/husk.jpg" alt="Coconut husk"></div><h3>The husk</h3><p>Coir mats, pots, baskets and rope.</p></div>
     <div class="part"><div class="ph"><img src="../assets/palm.jpg" alt="Coconut palm fronds"></div><h3>The leaves</h3><p>Woven baskets, roofing and brooms.</p></div>
     <div class="part"><div class="ph"><img src="../assets/spoons.jpg" alt="Coconut wood boards"></div><h3>The trunk</h3><p>Boards, floor tiles and flooring.</p></div>
-  </div>
-</div></section>
-
-<section id="people"><div class="w">
-  <div class="head"><div><span class="eb">The people</span><h2>Made by skilled hands.</h2></div><p class="lead">Climbers, dehuskers and coir spinners. Their work is the reason Kerala's coconut is known around the world.</p></div>
-  <div class="people">
-    <div><div class="ph"><img src="../assets/climb.jpg" alt="A climber on a coconut palm"></div><p>Climbers still go up the palm with a loop of coir rope around their feet.</p></div>
-    <div><div class="ph"><img src="../assets/husk.jpg" alt="Husking a coconut on an iron spike"></div><p>Husking on an iron spike. The fibre becomes coir.</p></div>
-    <div><div class="ph"><img src="../assets/coir.jpg" alt="Coir products in the store"></div><p>Their work, in every mmore than a nut product.</p></div>
   </div>
 </div></section>
 
@@ -363,7 +356,6 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   </div>
 </section>
 </main>
-<div class="mbar"><a href="#range">Explore the range</a><a href="tel:+919995777432">Call us</a></div>
 <footer><div class="w"><span>© 2026 Mezhukkattil Mills · Aluva, Kerala</span><span>Coconut since 1976</span></div></footer>
 
 <script>
@@ -374,7 +366,7 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     var st=t.children[i],tb=document.createElement('button');tb.innerHTML='<img src="'+st.querySelector('img').getAttribute('src')+'" alt=""><span>'+st.querySelector('h3').textContent+'</span>';(function(k){tb.onclick=function(){go(k)}})(i);th.appendChild(tb)}
   document.addEventListener('keydown',function(e){var r=t.getBoundingClientRect();if(r.top>innerHeight||r.bottom<0)return;if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
   function go(k){k=Math.max(0,Math.min(n-1,k));t.scrollTo({left:k*t.clientWidth,behavior:'smooth'})}
-  function upd(){cur=Math.round(t.scrollLeft/t.clientWidth);c.textContent=(cur+1)+' / '+n;for(var i=0;i<n;i++){d.children[i].className=i===cur?'on':'';th.children[i].className=i===cur?'on':''}var a=th.children[cur];th.scrollTo({left:a.offsetLeft-th.clientWidth/2+a.clientWidth/2,behavior:'smooth'})}
+  var last=-1;function upd(){cur=Math.round(t.scrollLeft/t.clientWidth);if(cur===last)return;last=cur;c.textContent=(cur+1)+' / '+n;for(var i=0;i<n;i++){d.children[i].className=i===cur?'on':'';th.children[i].className=i===cur?'on':''}var a=th.children[cur];th.scrollLeft=a.offsetLeft-th.clientWidth/2+a.clientWidth/2}
   t.addEventListener('scroll',function(){requestAnimationFrame(upd)},{passive:true});
   document.getElementById('prev').onclick=function(){go(cur-1)};
   document.getElementById('next').onclick=function(){go(cur+1)};
